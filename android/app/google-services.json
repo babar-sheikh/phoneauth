@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689965943622",
+    "project_id": "phoneuth-8043a",
+    "storage_bucket": "phoneuth-8043a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689965943622:android:ba340188fa68d0201f7347",
+        "android_client_info": {
+          "package_name": "com.example.phoneauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy-kP-XNGDFI0HO9dF9BLnF64I2lFEO54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
